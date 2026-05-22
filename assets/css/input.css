@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary - Using Figma D ORANGE (#F38501) and L ORANGE (#F99C01) */
+    /* Humne shades ko design ke context ke mutabiq adjust kiya hai */
+    --color-primary-50: #fff9f0;  /* Very light tint */
+    --color-primary-100: #ffeed6;
+    --color-primary-200: #ffd7a3;
+    --color-primary-300: #ffbc66;
+    --color-primary-400: #f99c01;  /* L ORANGE */
+    --color-primary-500: #f38501;  /* D ORANGE (Main CTA) */
+    --color-primary-600: #f38501;
+    --color-primary-700: #f38501;
+    --color-primary-800: #f38501;
+    --color-primary-900: #7a4300;
+
+    /* Text - Using BLACK (#161518) and GREY (#A09B9B) */
+    --color-text-main: #161518;    /* BLACK from Figma */
+    --color-text-muted: #A09B9B;   /* GREY from Figma */
+
+    /* Backgrounds - Using WHITE (#FFFFFF) and D BLUE (#0E1C31) */
+    --color-bg-body: #FFFFFF;      /* WHITE */
+    --color-bg-surface: #FFFFFF;
+    
+    /* Custom helper for Section Backgrounds */
+    --color-bg-dark: #0E1C31;      /* D BLUE from Figma */
+
+    /* Borders */
+    --color-border: #E5E5E5;
+
+    /* Success - Kept as is or can be adjusted if needed */
+    --color-success: #006b4d;
+    --color-success-light: #f0fdf7;
+    --color-success-dark: #022c1e;
+
+    /* Error */
+    --color-error: #dc2626;
+    --color-error-light: #fef2f2;
+    --color-error-dark: #7f1d1d;
+
+    /* Warning - Using Figma L ORANGE */
+    --color-warning: #F99C01;
+    --color-warning-light: #fffbeb;
+    --color-warning-dark: #78350f;
+
+    /* Info - Using Figma D BLUE */
+    --color-info: #0E1C31;
+    --color-info-light: #f0f4fd;
+    --color-info-dark: #050d18;
+
+    /* Typography, Radius, Shadows and others remain same as requested */
+    --font-body: 'Inter', system-ui, sans-serif;
+    --font-heading: 'Outfit', system-ui, sans-serif;
+    --radius-sm: 0.5rem;
+    --radius-md: 1rem;
+    --radius-lg: 1.5rem;
+    --radius-xl: 2rem;
+    --radius-full: 9999px;
+  }
+
+  .dark {
+    /* Dark Mode Mapping - Swap body to D BLUE */
+    --color-text-main: #FFFFFF;
+    --color-text-muted: #A09B9B;
+
+    --color-bg-body: #0E1C31;     /* D BLUE */
+    --color-bg-surface: #16243a;  /* Lighter shade of D BLUE */
+
+    --color-border: #1d2d44;
+  }
+  body {
+    @apply bg-[var(--color-bg-body)] text-[var(--color-text-main)] transition-colors duration-300;
+    font-family: 'Inter', sans-serif;
+  }
+}
